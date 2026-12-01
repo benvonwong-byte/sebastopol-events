@@ -409,6 +409,11 @@
   "lng": -122.806372399083,
   "at": 1792544712064
  },
+ "3637 frel rd., sebastopol, ca 95472": {
+  "lat": null,
+  "lng": null,
+  "at": 1796097610368
+ },
  "3703 main street, occidental, ca 95465": {
   "lat": 38.40873750179,
   "lng": -122.947415797367,
@@ -1448,6 +1453,11 @@
   "lat": 38.400573918681,
   "lng": -122.823240500424,
   "at": 1792543642938
+ },
+ "windsor creek senior center, 9231 foxwood dr., windsor, 95492": {
+  "lat": 38.552462119426,
+  "lng": -122.811278000052,
+  "at": 1796097526389
  },
  "wischemann hall, home of redwood rainbows square dance club, 465 morris st, sebastopol, ca 95472, usa": {
   "lat": 38.406556318481,
