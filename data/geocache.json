@@ -304,6 +304,16 @@
   "lng": -122.708235367986,
   "at": 1792543630738
  },
+ "216 east school street cotati, cotati, ca 94931": {
+  "lat": 38.323739272035,
+  "lng": -122.708235367986,
+  "at": 1797332112341
+ },
+ "216 east school street cotati, cotati, ca, 94931, us": {
+  "lat": 38.323739272035,
+  "lng": -122.708235367986,
+  "at": 1797332074557
+ },
  "2185 gravenstein hwy s, sebastopol, ca 95472": {
   "lat": 38.379442766723,
   "lng": -122.799234997249,
@@ -378,6 +388,16 @@
   "lat": 38.431277972985,
   "lng": -122.881947856994,
   "at": 1792543450964
+ },
+ "282 s high street, sebastopol , ca, 95472, us": {
+  "lat": 38.400896206981,
+  "lng": -122.825176037314,
+  "at": 1797332063460
+ },
+ "282 s high street, sebastopol, ca 95472": {
+  "lat": 38.400896206981,
+  "lng": -122.825176037314,
+  "at": 1797332112035
  },
  "282 south high street, sebastopol, ca 95472": {
   "lat": 38.400896206981,
@@ -723,6 +743,11 @@
   "lat": 38.401813375186,
   "lng": -122.825166976854,
   "at": 1792543481071
+ },
+ "725 bloomfield rd room 18, sebstopol, ca 95472": {
+  "lat": 38.370163909304,
+  "lng": -122.806756790359,
+  "at": 1797332048803
  },
  "7285 hayden ave, sebastopol, ca 95472": {
   "lat": 38.393840174638,
@@ -1118,6 +1143,16 @@
   "lat": null,
   "lng": null,
   "at": 1793213793849
+ },
+ "hillcrest middle school": {
+  "lat": null,
+  "lng": null,
+  "at": 1797332048424
+ },
+ "hms campus, room 18": {
+  "lat": null,
+  "lng": null,
+  "at": 1797332049522
  },
  "intercultural center - santa rosa campus": {
   "lat": null,
